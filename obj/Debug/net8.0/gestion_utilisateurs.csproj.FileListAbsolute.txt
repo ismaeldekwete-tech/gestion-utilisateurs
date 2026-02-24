@@ -1,0 +1,14 @@
+C:\Users\user\Documents\AppCsharp\gestion_utilisateurs\bin\Debug\net8.0\gestion_utilisateurs.exe
+C:\Users\user\Documents\AppCsharp\gestion_utilisateurs\bin\Debug\net8.0\gestion_utilisateurs.deps.json
+C:\Users\user\Documents\AppCsharp\gestion_utilisateurs\bin\Debug\net8.0\gestion_utilisateurs.runtimeconfig.json
+C:\Users\user\Documents\AppCsharp\gestion_utilisateurs\bin\Debug\net8.0\gestion_utilisateurs.dll
+C:\Users\user\Documents\AppCsharp\gestion_utilisateurs\bin\Debug\net8.0\gestion_utilisateurs.pdb
+C:\Users\user\Documents\AppCsharp\gestion_utilisateurs\obj\Debug\net8.0\gestion_utilisateurs.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Documents\AppCsharp\gestion_utilisateurs\obj\Debug\net8.0\gestion_utilisateurs.AssemblyInfoInputs.cache
+C:\Users\user\Documents\AppCsharp\gestion_utilisateurs\obj\Debug\net8.0\gestion_utilisateurs.AssemblyInfo.cs
+C:\Users\user\Documents\AppCsharp\gestion_utilisateurs\obj\Debug\net8.0\gestion_utilisateurs.csproj.CoreCompileInputs.cache
+C:\Users\user\Documents\AppCsharp\gestion_utilisateurs\obj\Debug\net8.0\gestion_utilisateurs.dll
+C:\Users\user\Documents\AppCsharp\gestion_utilisateurs\obj\Debug\net8.0\refint\gestion_utilisateurs.dll
+C:\Users\user\Documents\AppCsharp\gestion_utilisateurs\obj\Debug\net8.0\gestion_utilisateurs.pdb
+C:\Users\user\Documents\AppCsharp\gestion_utilisateurs\obj\Debug\net8.0\gestion_utilisateurs.genruntimeconfig.cache
+C:\Users\user\Documents\AppCsharp\gestion_utilisateurs\obj\Debug\net8.0\ref\gestion_utilisateurs.dll
